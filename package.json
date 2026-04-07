@@ -1,0 +1,19 @@
+{
+  "name": "pract-ci",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "venderizza",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0",
+    "supertest": "^7.2.2"
+  }
+}
