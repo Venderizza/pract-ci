@@ -8,4 +8,6 @@ app.get('/api/hello', (req, res) => {
     });
 });
 
+console.log("logs")
+
 export default app;
